@@ -20,6 +20,7 @@ for (const closePopupButton of closePopupButtons) {
 
 const createLoadingContainer = function () {
   const loadingContainer = document.querySelector('.loading-container');
+  console.log(loadingContainer);
   const loader = document.createElement('img');
   loader.src = '../../images/loader.gif';
   loader.alt = 'loader gif while the data loads';
